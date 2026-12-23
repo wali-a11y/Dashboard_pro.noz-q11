@@ -1,5 +1,10 @@
 
- pandas as pd
- plotly.express as px
- plotly.graph_objects as go
- streamlit as st
+streamlit
+pandas
+numpy
+plotly
+openpyxl
+xlsxwriter
+Pillow
+
+
